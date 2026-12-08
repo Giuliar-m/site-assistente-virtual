@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giulia Ribeiro — Assistente Virtual para Dermatologistas e Clínicas de Estética</title>
+  <meta name="description" content="Assistência virtual especializada para dermatologistas e clínicas de estética. Atendimento humanizado no WhatsApp, gestão de agenda, relatórios e apoio administrativo com organização e discrição.">
+  <meta name="theme-color" content="#3F2A32">
+
+  <!-- Brand Arch Monogram Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M10 60V28C10 15.85 19.85 6 32 6s22 9.85 22 22v32H10z' fill='%239C525E'/%3E%3Cpath d='M16 60V29C16 20.16 23.16 13 32 13s16 7.16 16 16v31' fill='none' stroke='%23FAF5F2' stroke-width='1.5' opacity='0.55'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%23FAF5F2'%3EG%3C/text%3E%3C/svg%3E">
+
+  <!-- Typography from Brand Identity Guide: Fraunces + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- Header -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Giulia Ribeiro — Voltar ao início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 44V20C2 10.059 10.059 2 20 2C29.941 2 38 10.059 38 20V44H2Z" fill="currentColor" class="brand-mark-bg"/>
+            <path d="M6.5 44V20.5C6.5 13.044 12.544 7 20 7C27.456 7 33.5 13.044 33.5 20.5V44" stroke="var(--brand-mark-stroke)" stroke-width="1.2"/>
+            <text x="20" y="32" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="18.5" font-weight="500" fill="var(--brand-mark-letter)">G</text>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Giulia Ribeiro</span>
+          <span class="brand-role">Assistente Virtual</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="#quem-sou-eu">Quem sou eu</a>
+        <a href="#como-ajudo">Como ajudo</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://wa.me/5521972427560?text=Ol%C3%A1%2C%20Giulia!%20Gostaria%20de%20conversar%20sobre%20a%20assist%C3%AAncia%20virtual%20para%20a%20minha%20cl%C3%ADnica."
+          class="btn btn-header"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.16 1.6 5.97L0 24l6.25-1.64a11.9 11.9 0 0 0 5.81 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41Zm-8.46 18.35h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.71.97.99-3.62-.23-.37a9.89 9.89 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.47-4.44 9.88-9.92 9.88Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          data-menu-toggle
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav" class="nav-mobile" aria-label="Menu mobile" hidden>
+      <div class="container nav-mobile-inner">
+        <a href="#quem-sou-eu" data-nav-link>Quem sou eu</a>
+        <a href="#como-ajudo" data-nav-link>Como ajudo</a>
+        <a href="#servicos" data-nav-link>O que eu faço pela sua clínica</a>
+        <a href="#como-funciona" data-nav-link>Como funciona</a>
+        <a href="#duvidas" data-nav-link>Perguntas frequentes</a>
+        <a
+          href="https://wa.me/5521972427560?text=Ol%C3%A1%2C%20Giulia!%20Gostaria%20de%20conversar%20sobre%20a%20assist%C3%AAncia%20virtual%20para%20a%20minha%20cl%C3%ADnica."
+          class="btn btn-primary nav-mobile-cta"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Fale comigo pelo WhatsApp
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- 1. CAPA / HERO -->
+    <section id="inicio" class="hero">
+      <div class="hero-orb hero-orb-top" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-bottom" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="hero-name">Giulia Ribeiro</span>
+            <span class="hero-position">Assistente Virtual para Dermatologistas e Clínicas de Estética</span>
+          </h1>
+
+          <div class="hero-divider" aria-hidden="true"></div>
+
+          <p class="hero-lead">
+            Cuido do atendimento, da agenda e da rotina administrativa da sua clínica com organização, estratégia e atenção aos detalhes. Tudo para proporcionar uma experiência acolhedora aos seus pacientes e mais tranquilidade para você dedicar seu tempo ao que realmente importa: cuidar deles.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://wa.me/5521972427560?text=Ol%C3%A1%2C%20Giulia!%20Gostaria%20de%20saber%20mais%20sobre%20a%20assist%C3%AAncia%20virtual%20para%20a%20minha%20cl%C3%ADnica."
+              class="btn btn-primary btn-lg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.16 1.6 5.97L0 24l6.25-1.64a11.9 11.9 0 0 0 5.81 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41Zm-8.46 18.35h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.71.97.99-3.62-.23-.37a9.89 9.89 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.47-4.44 9.88-9.92 9.88Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+              </svg>
+              <span>Fale comigo pelo WhatsApp</span>
+            </a>
+
+            <a href="#servicos" class="btn btn-ghost-light">
+              <span>Conhecer serviços</span>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 10h11M11 5.5L15.5 10 11 14.5"/>
+              </svg>
+            </a>
+          </div>
+
+          <p class="hero-contact-line">
+            <span>WhatsApp:</span>
+            <a
+              href="https://wa.me/5521972427560?text=Ol%C3%A1%2C%20Giulia!%20Gostaria%20de%20saber%20mais%20sobre%20a%20assist%C3%AAncia%20virtual%20para%20a%20minha%20cl%C3%ADnica."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="tabular-nums"
+            >(21) 97242-7560</a>
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-portrait-stage">
+            <div class="hero-portrait-arch" aria-hidden="true"></div>
+            <figure class="hero-portrait-frame">
+              <picture>
+                <source srcset="assets/giulia-capa.webp" type="image/webp">
+                <img
+                  src="assets/giulia-capa.jpg"
+                  alt="Giulia Ribeiro sorrindo — Assistente Virtual para Dermatologistas e Clínicas de Estética"
+                  width="900"
+                  height="900"
+                  fetchpriority="high"
+                  decoding="async"
+                >
+              </picture>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. QUEM SOU EU -->
+    <section id="quem-sou-eu" class="section section-creme">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy">
+            <h2 class="section-heading">Quem sou eu</h2>
+            <p class="section-subheadline">
+              Quem cuida dos bastidores para você cuidar dos seus pacientes.
+            </p>
+
+            <div class="about-story">
+              <p class="about-greeting">Oi, eu sou a Giulia!</p>
+              <p>
+                Ao longo dos anos, desenvolvi minha experiência lidando diretamente com pessoas, solucionando imprevistos e cuidando de cada detalhe da rotina profissional.
+              </p>
+              <p>
+                Hoje, levo essa experiência para o universo das clínicas, oferecendo um atendimento atencioso, organizado e humanizado. Meu compromisso é cuidar de cada contato com a mesma dedicação e cuidado que você teria, proporcionando uma experiência acolhedora aos seus pacientes e mais tranquilidade para você.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-media">
+            <figure class="about-arch-frame">
+              <picture>
+                <source srcset="assets/giulia-sobre.webp" type="image/webp">
+                <img
+                  src="assets/giulia-sobre.jpg"
+                  alt="Giulia Ribeiro em seu ambiente de trabalho aconchegante"
+                  width="960"
+                  height="1280"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </picture>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Minha trajetória -->
+        <div class="trajectory-block">
+          <h3 class="block-heading">Minha trajetória</h3>
+
+          <ol class="trajectory-list">
+            <li class="trajectory-item">
+              <span class="trajectory-badge tabular-nums">2 anos</span>
+              <div class="trajectory-body">
+                <h4>Atendimento ao público</h4>
+                <p>Em empresa de mobilidade urbana: aprendi a lidar com pessoas, resolver com calma e me comunicar com clareza.</p>
+              </div>
+            </li>
+
+            <li class="trajectory-item">
+              <span class="trajectory-badge">Hoje</span>
+              <div class="trajectory-body">
+                <h4>Analista de soluções</h4>
+                <p>Em empresa de tecnologia: entendo o problema, estruturo o processo e entrego a solução.</p>
+              </div>
+            </li>
+
+            <li class="trajectory-item">
+              <span class="trajectory-badge tabular-nums">2026</span>
+              <div class="trajectory-body">
+                <h4>Análise e Desenvolvimento de Sistemas</h4>
+                <p>Formação concluída este ano: lógica, organização e domínio de ferramentas digitais.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Desafios da rotina de uma clínica -->
+        <div class="challenges-block">
+          <div class="section-intro">
+            <h3 class="section-heading section-heading-md">Você estudou para cuidar, não para responder mensagens.</h3>
+            <p class="section-lead">
+              Quando o operacional acumula, a rotina fica pesada e oportunidades se perdem no meio do dia.
+            </p>
+          </div>
+
+          <div class="challenges-grid">
+            <article class="challenge-card">
+              <span class="challenge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+              </span>
+              <h4>Mensagens sem resposta</h4>
+              <p>Cada contato que espera demais é um paciente que pode escolher outra clínica.</p>
+            </article>
+
+            <article class="challenge-card">
+              <span class="challenge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="3"/>
+                  <path d="M16 2v4M8 2v4M3 10h18M9 15l2 2 4-4"/>
+                </svg>
+              </span>
+              <h4>Agenda com buracos e faltas</h4>
+              <p>Sem confirmação e remarcação organizadas, horários de consultas e procedimentos ficam vazios.</p>
+            </article>
+
+            <article class="challenge-card">
+              <span class="challenge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M12 7v5l3 2"/>
+                </svg>
+              </span>
+              <h4>Tempo perdido no administrativo</h4>
+              <p>Horas que deveriam ir para os pacientes, estudo e descanso viram tarefas operacionais.</p>
+            </article>
+
+            <article class="challenge-card">
+              <span class="challenge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
+                </svg>
+              </span>
+              <h4>Reputação e informações sem acompanhamento</h4>
+              <p>Falta de clareza sobre como agendar e avaliações sem retorno reduzem a confiança de novos pacientes.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3A. COMO EU AJUDO -->
+    <section id="como-ajudo" class="section section-light">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">Não só respondo mensagens: conduzo o paciente até o atendimento.</h2>
+          <p class="section-lead">
+            Cada atendimento segue um caminho pensado, do primeiro contato ao retorno. Assim, o interesse vira agendamento e o agendamento vira um paciente que volta.
+          </p>
+        </div>
+
+        <ol class="journey-steps">
+          <li class="journey-step">
+            <span class="step-circle tabular-nums" aria-hidden="true">1</span>
+            <div class="journey-step-body">
+              <h3>Primeiro contato</h3>
+              <p>Resposta rápida, acolhedora e sem frieza.</p>
+            </div>
+          </li>
+
+          <li class="journey-step">
+            <span class="step-circle tabular-nums" aria-hidden="true">2</span>
+            <div class="journey-step-body">
+              <h3>Entender a necessidade</h3>
+              <p>Faço as perguntas certas para saber o que o paciente deseja.</p>
+            </div>
+          </li>
+
+          <li class="journey-step">
+            <span class="step-circle tabular-nums" aria-hidden="true">3</span>
+            <div class="journey-step-body">
+              <h3>Apresentar consultas e procedimentos</h3>
+              <p>Informação clara que gera confiança e tira dúvidas.</p>
+            </div>
+          </li>
+
+          <li class="journey-step">
+            <span class="step-circle tabular-nums" aria-hidden="true">4</span>
+            <div class="journey-step-body">
+              <h3>Agendar e confirmar</h3>
+              <p>Horário fechado, lembrete enviado e menos faltas.</p>
+            </div>
+          </li>
+
+          <li class="journey-step">
+            <span class="step-circle tabular-nums" aria-hidden="true">5</span>
+            <div class="journey-step-body">
+              <h3>Acompanhar e fidelizar</h3>
+              <p>Retorno após o atendimento para o paciente voltar.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 3B. SERVIÇOS — O QUE EU FAÇO PELA SUA CLÍNICA -->
+    <section id="servicos" class="section section-bordo">
+      <div class="container">
+        <div class="services-header">
+          <div>
+            <h2 class="section-heading section-heading-light">O que eu faço pela sua clínica</h2>
+            <p class="section-lead section-lead-light">
+              Uma estrutura completa de atendimento, acompanhamento e apoio administrativo para sua rotina fluir com leveza e previsibilidade.
+            </p>
+          </div>
+
+          <div class="service-filters" role="tablist" aria-label="Filtrar serviços por categoria">
+            <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="todos">
+              Todos os serviços
+            </button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="atendimento">
+              Atendimento e pacientes
+            </button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="relatorios">
+              Organização e relatórios
+            </button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="administrativo">
+              Administrativo e reputação
+            </button>
+          </div>
+        </div>
+
+        <!-- Categoria 1: Atendimento e relacionamento com pacientes -->
+        <div class="service-group" data-category="atendimento">
+          <div class="service-group-header">
+            <h3>Atendimento e relacionamento com pacientes</h3>
+            <span class="service-group-count tabular-nums">8 frentes</span>
+          </div>
+
+          <div class="services-grid services-grid-4">
+            <article class="service-card">
+              <span class="service-num tabular-nums">01</span>
+              <h4>Atendimento de mensagens pelo WhatsApp</h4>
+              <p>Atendimento ágil e humanizado para garantir que nenhum paciente fique sem resposta.</p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-num tabular-nums">02</span>
+              <h4>Envio de informações sobre consultas e procedimentos</h4>
+              <p>Orientações claras, seguindo as informações e diretrizes estabelecidas pela clínica.</p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-num tabular-nums">03</span>
+              <h4>Agendamento de pacientes</h4>
+              <p>Organização dos horários para facilitar o acesso dos pacientes aos atendimentos.</p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-num tabular-nums">04</span>
+              <h4>Confirmação de consultas</h4>
+              <p>Redução de faltas por meio de confirmações e lembretes.</p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-num tabular-nums">05</span>
+              <h4>Reagendamentos e cancelamentos</h4>
+              <p>Gerenciamento das alterações para manter a agenda organizada e aproveitar os horários disponíveis.</p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-num tabular-nums">06</span>
+              <h4>Organização e atualização da agenda</h4>
+              <p>Controle dos compromissos para proporcionar uma rotina mais organizada.</p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-num tabular-nums">07</span>
+              <h4>Follow-up de interessados que ainda não agendaram</h4>
+              <p>Retomada estratégica do contato para recuperar oportunidades de agendamento.</p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-num tabular-nums">08</span>
+              <h4>Acompanhamento pós-atendimento</h4>
+              <p>Mensagens administrativas de acolhimento para fortalecer o relacionamento com os pacientes.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Categoria 2: Organização e relatórios -->
+        <div class="service-group" data-category="relatorios">
+          <div class="service-group-header">
+            <h3>Organização e relatórios</h3>
+            <span class="service-group-count tabular-nums">3 frentes</span>
+          </div>
+
+          <div class="services-grid services-grid-3">
+            <article class="service-card">
+              <span class="service-num tabular-nums">09</span>
+              <h4>Relatório mensal de pacientes atendidos</h4>
+              <p>Visibilidade sobre o volume de pacientes acompanhados durante o mês.</p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-num tabular-nums">10</span>
+              <h4>Relatório de mensagens respondidas</h4>
+              <p>Acompanhamento da quantidade de mensagens atendidas mensalmente.</p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-num tabular-nums">11</span>
+              <h4>Organização de informações para acompanhamento dos atendimentos</h4>
+              <p>Dados organizados para facilitar o controle e a análise da rotina da clínica.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Categoria 3: Apoio administrativo e reputação digital -->
+        <div class="service-group" data-category="administrativo">
+          <div class="service-group-header">
+            <h3>Apoio administrativo e reputação digital</h3>
+            <span class="service-group-count tabular-nums">5 frentes</span>
+          </div>
+
+          <div class="services-grid services-grid-5">
+            <article class="service-card">
+              <span class="service-num tabular-nums">12</span>
+              <h4>Apoio na emissão e envio de notas fiscais referentes aos serviços prestados pela clínica</h4>
+              <p>Mais praticidade e organização nos processos administrativos.</p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-num tabular-nums">13</span>
+              <h4>Gerenciamento das avaliações e feedbacks no Google</h4>
+              <p>Fortalecimento da reputação digital e acompanhamento da experiência dos pacientes.</p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-num tabular-nums">14</span>
+              <h4>Solicitação de avaliações aos pacientes</h4>
+              <p>Incentivo aos pacientes satisfeitos para compartilharem suas experiências.</p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-num tabular-nums">15</span>
+              <h4>Acompanhamento e respostas às avaliações recebidas</h4>
+              <p>Cuidado com a comunicação e a imagem da clínica no Google.</p>
+            </article>
+
+            <article class="service-card">
+              <span class="service-num tabular-nums">16</span>
+              <h4>Encaminhamento de feedbacks negativos à responsável pela clínica</h4>
+              <p>Identificação de oportunidades de melhoria e atenção às necessidades dos pacientes.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="services-cta-bar">
+          <p>Cada clínica tem sua própria rotina. Podemos alinhar exatamente o que faz mais sentido para o seu momento.</p>
+          <a
+            href="https://wa.me/5521972427560?text=Ol%C3%A1%2C%20Giulia!%20Vi%20os%20seus%20servi%C3%A7os%20e%20gostaria%20de%20conversar%20sobre%20a%20rotina%20da%20minha%20cl%C3%ADnica."
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Fale comigo pelo WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COMO FUNCIONA -->
+    <section id="como-funciona" class="section section-creme">
+      <div class="container">
+        <div class="process-layout">
+          <div class="process-column">
+            <h2 class="section-heading">Um processo simples, sem complicação.</h2>
+            <p class="section-lead">
+              Do primeiro alinhamento à rotina em andamento, cada etapa é pensada para você sentir segurança desde o início.
+            </p>
+
+            <ol class="process-timeline">
+              <li class="process-step">
+                <span class="step-circle tabular-nums" aria-hidden="true">1</span>
+                <div class="process-step-body">
+                  <h3>Conversa inicial</h3>
+                  <p>Entendo seus serviços, seu público e o que mais pesa na sua rotina.</p>
+                </div>
+              </li>
+
+              <li class="process-step">
+                <span class="step-circle tabular-nums" aria-hidden="true">2</span>
+                <div class="process-step-body">
+                  <h3>Mapeamento da rotina</h3>
+                  <p>Desenho como agenda, mensagens e retornos vão funcionar.</p>
+                </div>
+              </li>
+
+              <li class="process-step">
+                <span class="step-circle tabular-nums" aria-hidden="true">3</span>
+                <div class="process-step-body">
+                  <h3>Implantação</h3>
+                  <p>Começo a atender, organizar e conduzir seus pacientes.</p>
+                </div>
+              </li>
+
+              <li class="process-step">
+                <span class="step-circle tabular-nums" aria-hidden="true">4</span>
+                <div class="process-step-body">
+                  <h3>Acompanhamento e ajustes</h3>
+                  <p>Reviso o que funciona e melhoro o processo continuamente.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <aside class="lgpd-panel" aria-label="Discrição e confidencialidade">
+            <div class="lgpd-card">
+              <div class="lgpd-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M9 12l2 2 4-4"/>
+                </svg>
+              </div>
+              <h3>Discrição como padrão</h3>
+              <p>
+                Cuidado rigoroso com os dados dos seus pacientes, confidencialidade e sigilo profissional em todas as etapas, em linha com as diretrizes da LGPD.
+              </p>
+              <ul class="lgpd-points">
+                <li>Acesso autorizado e transparente à comunicação da clínica</li>
+                <li>Sigilo total sobre agendas, contatos e informações administrativas</li>
+                <li>Atuação alinhada às boas práticas da Lei Geral de Proteção de Dados</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+
+        <!-- O que você ganha -->
+        <div class="benefits-block">
+          <div class="section-intro">
+            <h3 class="section-heading section-heading-md">Uma clínica mais organizada e um atendimento que transmite confiança.</h3>
+            <p class="section-lead">
+              Mais do que tarefas executadas, a assistência virtual devolve tranquilidade e constância para o seu dia a dia.
+            </p>
+          </div>
+
+          <div class="benefits-grid">
+            <article class="benefit-card">
+              <span class="benefit-badge tabular-nums" aria-hidden="true">1</span>
+              <h4>Mais tempo para o que importa</h4>
+              <p>Você foca nos pacientes e eu cuido das tarefas administrativas combinadas.</p>
+            </article>
+
+            <article class="benefit-card">
+              <span class="benefit-badge tabular-nums" aria-hidden="true">2</span>
+              <h4>Pacientes bem atendidos</h4>
+              <p>Cuidado desde a primeira mensagem, com linguagem acolhedora.</p>
+            </article>
+
+            <article class="benefit-card">
+              <span class="benefit-badge tabular-nums" aria-hidden="true">3</span>
+              <h4>Rotina previsível</h4>
+              <p>Processos claros para agenda, mensagens e retornos.</p>
+            </article>
+
+            <article class="benefit-card">
+              <span class="benefit-badge tabular-nums" aria-hidden="true">4</span>
+              <h4>Um único ponto de contato</h4>
+              <p>Atendimento, organização e acompanhamento conduzidos pela mesma profissional e com o mesmo padrão.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PERGUNTAS FREQUENTES (FAQ) -->
+    <section id="duvidas" class="section section-light">
+      <div class="container">
+        <div class="faq-header">
+          <h2 class="section-heading">Tudo o que você precisa saber antes de começar</h2>
+          <p class="section-lead">
+            Tire suas dúvidas sobre como funciona o contrato, o início da parceria e a forma como conduzo o atendimento da sua clínica na prática.
+          </p>
+        </div>
+
+        <div class="faq-layout">
+          <div class="faq-visual">
+            <figure class="faq-photo-frame">
+              <picture>
+                <source srcset="assets/escritorio-faq.webp" type="image/webp">
+                <img
+                  src="assets/escritorio-faq.jpg"
+                  alt="Ambiente de trabalho organizado, calmo e iluminado, representando a rotina estruturada da assistência virtual"
+                  width="896"
+                  height="1200"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </picture>
+            </figure>
+          </div>
+
+          <div class="faq-list" data-faq-list>
+            <div class="faq-item is-open">
+              <h3 class="faq-question-heading">
+                <button
+                  type="button"
+                  class="faq-trigger"
+                  id="faq-btn-1"
+                  aria-expanded="true"
+                  aria-controls="faq-panel-1"
+                >
+                  <span>Como funciona o contrato com a Giulia?</span>
+                  <span class="faq-chevron" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 7.5L10 12.5L15 7.5"/>
+                    </svg>
+                  </span>
+                </button>
+              </h3>
+              <div
+                id="faq-panel-1"
+                class="faq-panel"
+                role="region"
+                aria-labelledby="faq-btn-1"
+              >
+                <div class="faq-panel-inner">
+                  <p>
+                    Sou prestadora de serviços como pessoa jurídica (PJ). A parceria é formalizada por contrato, com as responsabilidades, os serviços contratados e as condições previamente alinhados. Tudo de forma profissional e transparente.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-question-heading">
+                <button
+                  type="button"
+                  class="faq-trigger"
+                  id="faq-btn-2"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-2"
+                >
+                  <span>Quanto tempo leva para começar?</span>
+                  <span class="faq-chevron" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 7.5L10 12.5L15 7.5"/>
+                    </svg>
+                  </span>
+                </button>
+              </h3>
+              <div
+                id="faq-panel-2"
+                class="faq-panel"
+                role="region"
+                aria-labelledby="faq-btn-2"
+              >
+                <div class="faq-panel-inner">
+                  <p>
+                    Realizamos a reunião de alinhamento, organizamos os acessos e processos. Esse processo leva até 3 dias úteis para garantir que tudo comece de forma estruturada.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-question-heading">
+                <button
+                  type="button"
+                  class="faq-trigger"
+                  id="faq-btn-3"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-3"
+                >
+                  <span>Vocês fazem remarketing?</span>
+                  <span class="faq-chevron" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 7.5L10 12.5L15 7.5"/>
+                    </svg>
+                  </span>
+                </button>
+              </h3>
+              <div
+                id="faq-panel-3"
+                class="faq-panel"
+                role="region"
+                aria-labelledby="faq-btn-3"
+              >
+                <div class="faq-panel-inner">
+                  <p>
+                    Sim! Realizo follow-up estratégico com pacientes e interessados que ainda não finalizaram o agendamento, além de acompanhamentos e retornos, sempre seguindo as orientações e os alinhamentos feitos com a clínica.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-question-heading">
+                <button
+                  type="button"
+                  class="faq-trigger"
+                  id="faq-btn-4"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-4"
+                >
+                  <span>Quem vai estar na linha de frente do meu atendimento?</span>
+                  <span class="faq-chevron" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 7.5L10 12.5L15 7.5"/>
+                    </svg>
+                  </span>
+                </button>
+              </h3>
+              <div
+                id="faq-panel-4"
+                class="faq-panel"
+                role="region"
+                aria-labelledby="faq-btn-4"
+              >
+                <div class="faq-panel-inner">
+                  <p>
+                    Eu mesma, Giulia, serei responsável pelo atendimento e pela organização das demandas combinadas. Assim, você terá um contato direto comigo e a segurança de contar com uma profissional que acompanha de perto a rotina da sua clínica.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-question-heading">
+                <button
+                  type="button"
+                  class="faq-trigger"
+                  id="faq-btn-5"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-5"
+                >
+                  <span>Como você acessa o WhatsApp do meu atendimento?</span>
+                  <span class="faq-chevron" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 7.5L10 12.5L15 7.5"/>
+                    </svg>
+                  </span>
+                </button>
+              </h3>
+              <div
+                id="faq-panel-5"
+                class="faq-panel"
+                role="region"
+                aria-labelledby="faq-btn-5"
+              >
+                <div class="faq-panel-inner">
+                  <p>
+                    O acesso é realizado pelo WhatsApp Web, por meio da conexão autorizada pela clínica. O acesso principal (telefone e chip) permanece com você, enquanto utilizo o acesso secundário para realizar os atendimentos. Dessa forma, você consegue acompanhar as conversas em andamento.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. VAMOS CONVERSAR? -->
+    <section id="contato" class="section section-cta">
+      <div class="cta-orb" aria-hidden="true"></div>
+
+      <div class="container cta-inner">
+        <div class="cta-content">
+          <h2 class="cta-heading">Vamos organizar a rotina da sua clínica?</h2>
+          <p class="cta-lead">
+            Me chame para uma conversa sem compromisso e descubra como posso ajudar a tornar o atendimento mais organizado, humanizado e eficiente, proporcionando mais tranquilidade para sua rotina.
+          </p>
+
+          <a
+            href="https://wa.me/5521972427560?text=Ol%C3%A1%2C%20Giulia!%20Gostaria%20de%20conversar%20sem%20compromisso%20sobre%20como%20organizar%20a%20rotina%20da%20minha%20cl%C3%ADnica."
+            class="btn btn-primary btn-lg"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.16 1.6 5.97L0 24l6.25-1.64a11.9 11.9 0 0 0 5.81 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41Zm-8.46 18.35h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.71.97.99-3.62-.23-.37a9.89 9.89 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.47-4.44 9.88-9.92 9.88Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+            </svg>
+            <span>Chamar no WhatsApp</span>
+          </a>
+
+          <div class="contact-card">
+            <h3>Contatos</h3>
+            <p class="contact-item">
+              <span>WhatsApp:</span>
+              <a
+                href="https://wa.me/5521972427560?text=Ol%C3%A1%2C%20Giulia!%20Gostaria%20de%20conversar%20sobre%20a%20assist%C3%AAncia%20virtual."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="tabular-nums"
+              >(21) 97242-7560</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-footer" aria-hidden="true">
+          <svg viewBox="0 0 40 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 44V20C2 10.059 10.059 2 20 2C29.941 2 38 10.059 38 20V44H2Z" fill="#9C525E"/>
+            <path d="M6.5 44V20.5C6.5 13.044 12.544 7 20 7C27.456 7 33.5 13.044 33.5 20.5V44" stroke="rgba(250,245,242,0.5)" stroke-width="1.2"/>
+            <text x="20" y="32" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="18.5" font-weight="500" fill="#FAF5F2">G</text>
+          </svg>
+        </span>
+        <div>
+          <p class="footer-name">Giulia Ribeiro</p>
+          <p class="footer-subtitle">Assistente Virtual para Dermatologistas e Clínicas de Estética</p>
+        </div>
+      </div>
+
+      <div class="footer-meta">
+        <a
+          href="https://wa.me/5521972427560?text=Ol%C3%A1%2C%20Giulia!%20Gostaria%20de%20saber%20mais%20sobre%20a%20assist%C3%AAncia%20virtual."
+          class="footer-wa tabular-nums"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          WhatsApp: (21) 97242-7560
+        </a>
+        <p class="footer-copy">© 2026 Giulia Ribeiro. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button (appears gently after hero scroll) -->
+  <a
+    href="https://wa.me/5521972427560?text=Ol%C3%A1%2C%20Giulia!%20Gostaria%20de%20conversar%20sobre%20a%20assist%C3%AAncia%20virtual%20para%20a%20minha%20cl%C3%ADnica."
+    class="floating-wa"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar com Giulia Ribeiro pelo WhatsApp"
+    data-floating-wa
+  >
+    <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.16 1.6 5.97L0 24l6.25-1.64a11.9 11.9 0 0 0 5.81 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41Zm-8.46 18.35h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.71.97.99-3.62-.23-.37a9.89 9.89 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.47-4.44 9.88-9.92 9.88Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+    </svg>
+    <span>Falar no WhatsApp</span>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
